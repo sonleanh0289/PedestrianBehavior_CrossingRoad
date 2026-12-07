@@ -1,0 +1,33 @@
+# PPO class is a step/rollout carrier only; use the dedicated BC-only launcher.
+engine_settings:
+  time_scale: 1
+  capture_frame_rate: 50
+  target_frame_rate: -1
+behaviors:
+  PedestrianMultiVehicle115RiskV7:
+    trainer_type: ppo
+    hyperparameters:
+      batch_size: 64
+      buffer_size: 2048
+      learning_rate: 7.5e-5
+      num_epoch: 3
+    network_settings:
+      normalize: false
+      hidden_units: 128
+      num_layers: 2
+    behavioral_cloning:
+      demo_path: TrainingData/ImitationVRV7Risk115_51_20261115/train
+      strength: 0.5
+      steps: 200000
+      batch_size: 128
+      num_epoch: 1
+      samples_per_update: 1536
+    reward_signals:
+      extrinsic:
+        gamma: 0.999
+        strength: 1.0
+    max_steps: 200000
+    checkpoint_interval: 25000
+    keep_checkpoints: 10
+    time_horizon: 64
+    summary_freq: 5000

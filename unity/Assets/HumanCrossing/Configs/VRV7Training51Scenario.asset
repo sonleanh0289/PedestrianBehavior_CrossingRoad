@@ -1,0 +1,38 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 679048cd27f3dde4c81be560588243b5, type: 3}
+  m_Name: VRV7Training51Scenario
+  m_EditorClassIdentifier: HumanCrossing.Runtime::HumanCrossing.Configuration.ScenarioConfig
+  scenarioId: SC_VR_HANDS_FAST_V1
+  minimumVehicleSpeedMps: 13.888889
+  maximumVehicleSpeedMps: 22.22
+  minimumSpawnDistance: 80
+  maximumSpawnDistance: 120
+  vehicleLaneCenterX: -2
+  nonReactiveWeight: 40
+  slowDownWeight: 20
+  yieldStopWeight: 20
+  emergencyBrakeWeight: 20
+  forceVehicleResponseProfile: 0
+  forcedResponseProfile: 0
+  responseLookaheadSeconds: 4
+  responseSafetyTimeGapSeconds: 0.75
+  emergencyTriggerSeconds: 1.25
+  responseClearanceDelaySeconds: 0.75
+  vehicleStopBufferMeters: 1.5
+  slowDownFactor: 0.4
+  minimumSlowSpeedMps: 3
+  pedestrianRadiusMeters: 0.4
+  laneSafetyMarginMeters: 0.25
+  timeoutSeconds: 60
+  useFixedSeed: 0
+  fixedSeed: 12345
